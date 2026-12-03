@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: Staff Profiles Website
- * Plugin URI:  https://softqualabs.co.ke
+ * Plugin URI:  https://softzqualabs.co.ke
  * Description: Open-source WordPress staff profile directory system with custom post type, configurable institutional email domain validation, dynamic email-prefix slug URLs, BibTeX (.bib) parser with APA 7th citations, two-step profile onboarding, tabbed editor portal, and role-based access control.
  * Version:     2.4.0
  * Author:      Saul N. Mupalia
- * Author URI:  https://softqualabs.co.ke
+ * Author URI:  https://softzqualabs.co.ke
  * License:     GPL-2.0-or-later
  * Text Domain: staff-profiles
  */

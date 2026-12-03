@@ -2,6 +2,8 @@
 
 An open-source WordPress system for managing staff and faculty profiles in universities, colleges, schools, and other institutions.
 
+**Live Demo:** [https://profiles.softzqualabs.co.ke](https://profiles.softzqualabs.co.ke)
+
 It ships as a ready-to-run WordPress installation with a custom theme (`staff-profiles-theme`), a custom plugin (`staff-profiles`), and standalone frontend pages so staff members can update their own profiles without ever touching the WordPress admin dashboard.
 
 ---
@@ -226,7 +228,7 @@ When an administrator grants or resets a staff login account, the system generat
 
 Built and open-sourced by **Saul N. Mupalia**.
 
-- **Website:** [https://softqualabs.co.ke](https://softqualabs.co.ke)
+- **Website:** [https://softzqualabs.co.ke](https://softzqualabs.co.ke)
 - **Email:** [saulnyongesa4@gmail.com](mailto:saulnyongesa4@gmail.com)
 - **Phone / WhatsApp:** +254 708 560 861 (`0708560861`)
 
