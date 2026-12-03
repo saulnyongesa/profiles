@@ -1,0 +1,26 @@
+# Uploaded media & user content (keep security .htaccess and index.php)
+wp-content/uploads/*
+!wp-content/uploads/.htaccess
+!wp-content/uploads/index.php
+
+# WordPress upgrade & cache directories
+wp-content/upgrade/*
+!wp-content/upgrade/index.php
+wp-content/cache/
+wp-content/backup-db/
+wp-content/backups/
+wp-content/debug.log
+
+# Environment & local secrets
+.env
+.env.*
+*.log
+*.sql.gz
+*.bak
+*.swp
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

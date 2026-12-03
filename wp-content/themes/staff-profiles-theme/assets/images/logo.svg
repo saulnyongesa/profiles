@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Staff Profiles Website Logo">
+  <defs>
+    <linearGradient id="spShieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#006400"/>
+      <stop offset="100%" stop-color="#004200"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer Shield -->
+  <path d="M60 6 L108 24 V60 C108 88 86 106 60 114 C34 106 12 88 12 60 V24 Z" fill="url(#spShieldGrad)" stroke="#c5a059" stroke-width="4"/>
+  <!-- Inner Accent Border -->
+  <path d="M60 14 L100 29 V59 C100 82 81 98 60 105 C39 98 20 82 20 59 V29 Z" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+  <!-- Crimson Ribbon Banner -->
+  <rect x="26" y="72" width="68" height="18" rx="4" fill="#980000"/>
+  <!-- Stylized Person / Academic Emblem -->
+  <circle cx="60" cy="40" r="11" fill="#ffffff"/>
+  <path d="M40 66 C40 55 49 52 60 52 C71 52 80 55 80 66 Z" fill="#ffffff"/>
+  <!-- SP Monogram on Ribbon -->
+  <text x="60" y="85" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2" fill="#ffffff">STAFF</text>
+</svg>
